@@ -1,0 +1,194 @@
+# Baris Perintah #
+
+Untuk menjalankan ZAP via garis perintah, anda akan perlu untuk mencari skrip memulai ke ZAP.
+**Windows:**
+
+
+``````````
+C:\File Program (x86)\OWASP\Zed Attack Proxy\zap.bat
+``````````
+
+**Mac:**
+
+
+``````````
+/Applications/OWASP\ ZAP.app/Contents/Java/zap.sh
+``````````
+
+**Linux:**
+`zap.sh` akan ada di bawah direktori dimana ZAP telah terinstal.
+
+Alternatif lainnya, anda bisa menjalankan file JAR secara langsung:
+
+
+``````````
+java -jar zap.jar
+``````````
+
+Semua pilihan berikut ini bisa dilalui untuk apa saja dari ini.
+
+## Pilihan ##
+
+ZAP mendukung pilihan garis perintah berikut ini:
+
+<table> 
+ <tbody>
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-versi</td>
+   <td>Laporan pada versi ZAP</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-cmd</td>
+   <td>Menjalankan pada garis (meninggalkan ketika pilihan baris perintah tuntas)</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-daemon</td>
+   <td>Memulai ZAP pada mode daemon, yaitu tanpa sebuah UI</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-config &lt;kvpair&gt;</td>
+   <td>Mengesampingkan yang ditentukan kunci = nilai pasangan pada file konfigurasi. <code>-config</code> pilihan garis perintah ditetapkan dalam pesanan sesuai yang mereka tentukan.</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-configfile &lt;path&gt;</td>
+   <td>Mengesampingkan kunci=nilai pasangan dengan itu pada file properti yang ditentukan</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-dir &lt;dir&gt;</td>
+   <td>Mempergunakan direktori yang terperinci sebagai gantinya dari satu default</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-memasang dir &lt;dir&gt;</td>
+   <td>Membatalkan kode yang mendeteksi dimana ZAP yang telah terinstal dengan daftar yang telah ditentukan</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-h</td>
+   <td>Menampilkan semua dari pilihan baris perintah yang tersedia, termasuk pada yang ditambahkan oleh add-on</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-bantuan</td>
+   <td>Sama seperti -h</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-sesi baru &lt;path&gt;</td>
+   <td>Membuat sebuah sesi terbaru pada lokasi yang ditentukan</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-sesi &lt;path&gt;</td>
+   <td>Membuka sesi yang ditentukan setelah memulai ZAP</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-tuan rumah &lt;host&gt;</td>
+   <td>Mengesampingkan host yang dipergunakan untuk proxy yang ditetapkan pada file konfigurasi</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-pelabuhan &lt;port&gt;</td>
+   <td>Mengesampingkan port yang dipergunakan untuk proxy yang ditetapkan pada file konfigurasi</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-mem rendah</td>
+   <td>Menggunakan database sebagai gantinya dari sebuah memori sebanyak mungkin - ini masih menjadi bahan percobaan</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-experimentaldb</td>
+   <td>Menggunakan bahan percobaan kode database umum, yang tidak mengherankan juga tetap menjadi bahan percobaan</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-tambahkan pada install &lt;addon&gt;</td>
+   <td>Menginstal add-on yang ditentukan dari ZAP Pasartertentu</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-addoninstallall</td>
+   <td>Menginstal semua add-on yang terdapat dari ZAP Pasartertentu</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-addonuninstall &lt;addon&gt;</td>
+   <td>Copot pemasangan add-on yang ditentukan</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-addonupdate</td>
+   <td>Perbarui semua perubahan add-on dari Marketplace ZAP</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-addonlist</td>
+   <td>Daftarkan semua add-on yang terpasang</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-script &lt;script&gt;</td>
+   <td>Menjalankan script tertentu (sistem file path) jika baris perintah/daemon, atau hanya beban jika GUI</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-last_scan_report &lt;path&gt;</td>
+   <td>Menghasilkan 'Laporan Pindaian Terakhir' kedalam path yang ditentukan</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td>-suppinfo</td>
+   <td>Rincian keluaran yang relevan untuk mendukung dan pemecahan masalah (untuk konsol/standar). Seperti: versi ZAP, versi java, diinstal add-ons dan versi info lokal, sistem operasi, dll.</td>
+  </tr> 
+ </tbody>
+</table>
+
+
+Pilihan `-session` dan `-newsession` saling eksklusif. Kesalahan akan ditampilkan dan ZAP keluar (jika tidak pada GUI) ketika kedua opsi ditetapkan.
+Jalur relatif ke berkas sesi yang diselesaikan terhadap direktori "sesi" yang terletak di direktori home ZAP (default atau ditentukan dengan `-dir` option).
+Kunci konfigurasi seharusnya ditentukan menggunakan titik notasi yang berdasarkan lokasi mereka pada file dari konfigurasi XML, misalnya:
+
+
+``````````
+<zap-script> -config api.key=12345 -config connection.timeoutInSecs=60
+``````````
+
+Sebagai catatan bahwa add-on bisa menambah pilihan garis perintah tambahan.
+
+Contoh:
+
+ *  Memulai ZAP pada mode 'daemon' dengan sebuah sesi terbaru yang telah dibuat pada sebuah jalur yang ditentukan:
+    
+    ``````````
+    <zap-script> -daemon -newsession session
+    ``````````
+ *  Membuat sebuah laporan dari peninjauan terakhir dari sebuah sesi yang ada dan keluar dari ZAP setelah selesai:
+    
+    ``````````
+    <zap-script> -last_scan_report /full/path/to/save/report.xml -session /full/path/to/existing/session -cmd
+    ``````````
+
+## See also ##
+
+<table> 
+ <tbody>
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td> <a href="HelpIntro" rel="nofollow">Introduction</a></td>
+   <td>the introduction to ZAP</td>
+  </tr> 
+  <tr>
+   <td>&nbsp;&nbsp;&nbsp;&nbsp;</td>
+   <td> <a href="HelpStartConceptsApi" rel="nofollow">API</a></td>
+   <td>untuk mengendalikan ZAP secara matematis</td>
+  </tr> 
+ </tbody>
+</table>
